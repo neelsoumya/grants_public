@@ -4,6 +4,8 @@
 
 - _Headline_ `SKILLS.md` is all you need!
 
+- The `SKILLS` are available in folder `academic-grant-writer`
+
 - Publicly available
 
 - AI, agentic AI, explainable AI, responsible AI, AI in healthcare
